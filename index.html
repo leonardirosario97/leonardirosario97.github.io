@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Rosario Leonardi, AI research scientist working on simulation, synthetic data, and computer vision, with an interest in robotics.">
+  <meta name="color-scheme" content="light">
+  <title>Rosario Leonardi · AI Research Scientist</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header wrap" id="top">
+    <a class="wordmark" href="#top">Rosario Leonardi</a>
+    <nav aria-label="Main navigation">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#publications">Publications</a>
+    </nav>
+  </header>
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="name">
+      <div class="intro">
+        <h1 id="name">Rosario Leonardi</h1>
+        <p class="affiliation">AI Research Scientist · Catania, Italy</p>
+        <p class="lead">I build simulators and synthetic data pipelines for computer vision. I’m interested in using simulation to train and evaluate robotic perception systems.</p>
+        <p class="muted">I’m a postdoctoral researcher at the University of Catania, where I work on egocentric vision and human–robot collaboration.</p>
+        <div class="actions">
+          <a href="#experience">Résumé</a>
+          <a href="https://scholar.google.com/citations?user=yKMoekcAAAAJ">Google Scholar</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading"><h2 id="projects-title">Selected projects</h2></div>
+      <div class="projects">
+        <article class="project">
+          <div>
+            <h3>EgoInteract</h3>
+            <p class="eyebrow">2026 · First-author preprint</p>
+            <p>I built the Unity simulator and generated the dataset of approximately 1.9 million synthetic first-person video frames, with spatial and temporal annotations.</p>
+            <p>I ran experiments on hand–object interaction detection and next-active object detection, which asks which object a person will interact with next.</p>
+            <div class="links"><a href="https://fpv-iplab.github.io/EgoInteract/">Project &amp; demos</a><a href="https://github.com/fpv-iplab/EgoInteract">Code</a></div>
+          </div>
+          <video class="project-preview" controls playsinline preload="none" aria-label="EgoInteract simulation demo" poster="https://fpv-iplab.github.io/EgoInteract/static/images/carousel1.jpg">
+            <source src="https://fpv-iplab.github.io/EgoInteract/static/videos/c2.mp4" type="video/mp4">
+          </video>
+        </article>
+        <article class="project">
+          <div>
+            <h3>HOI-Synth</h3>
+            <p class="eyebrow">ECCV 2024 · IJCV 2026</p>
+            <p>I developed the synthetic data generation pipeline, built the benchmark, and ran the experiments across VISOR, EgoHOS, and ENIGMA-51.</p>
+            <p>With only 10% of the labeled real data, adding synthetic data improved hand–object interaction detection over real-only baselines on all three benchmarks.</p>
+            <div class="links"><a href="https://fpv-iplab.github.io/HOI-Synth/">Project &amp; data</a><a href="https://github.com/fpv-iplab/HOI-Synth">Code</a><a href="https://doi.org/10.1007/s11263-026-02838-8">Paper</a></div>
+          </div>
+          <video class="project-preview" controls playsinline preload="none" aria-label="HOI-Synth data generation pipeline demo" poster="https://fpv-iplab.github.io/HOI-Synth/img/HOI-Synth.png">
+            <source src="https://fpv-iplab.github.io/HOI-Synth/video/hoi_synth_pipeline.mp4" type="video/mp4">
+          </video>
+        </article>
+        <article class="project">
+          <div>
+            <h3>EgoISM-HOI</h3>
+            <p class="eyebrow">CVIU 2024 · First author</p>
+            <p>An industrial vision pipeline and dataset with 39,304 real and synthetic RGB images, alongside depth maps and instance masks. I contributed to the software, methodology, and data curation.</p>
+            <div class="links"><a href="https://nextvisionlab.github.io/egoism-hoi/">Project &amp; data</a><a href="https://github.com/NextVisionLab/egoism-hoi">Code</a><a href="https://doi.org/10.1016/j.cviu.2024.103984">Paper</a></div>
+          </div>
+          <video class="project-preview" controls playsinline preload="none" aria-label="EgoISM-HOI industrial vision demo" poster="https://nextvisionlab.github.io/egoism-hoi/img/fig_ehoi_example_w_anns.png">
+            <source src="https://nextvisionlab.github.io/egoism-hoi/video/video_metodo.mp4" type="video/mp4">
+          </video>
+        </article>
+      </div>
+      <div class="other-projects">
+        <h3>Collaborative work</h3>
+        <ul class="rows">
+          <li><a href="https://fpv-iplab.github.io/ENIGMA-360/">ENIGMA-360</a><span>Synchronized first- and third-person industrial video</span></li>
+          <li><a href="https://fpv-iplab.github.io/ENIGMA-51/">ENIGMA-51</a><span>Annotated first-person videos of industrial procedures</span></li>
+          <li><a href="https://fpv-iplab.github.io/WISH/">WISH</a><span>In-hand object segmentation learned from human narrations</span></li>
+          <li><a href="https://arxiv.org/abs/2507.13326">Real-time industrial vision</a><span>Hand–object interaction detection from streaming video</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section experience" id="experience" aria-labelledby="experience-title">
+      <div class="section-heading"><h2 id="experience-title">Experience</h2></div>
+      <div class="experience-grid">
+        <div class="timeline">
+          <article><p class="eyebrow">Oct 2023 – Present</p><h3>Postdoctoral Researcher</h3><p class="org">University of Catania</p><p>I design synthetic data pipelines in Unity and NVIDIA Isaac Sim and curate multimodal datasets for procedural activity recognition, error detection, and human–robot collaboration.</p></article>
+          <article><p class="eyebrow">Sep 2024 – Dec 2025</p><h3>R&amp;D Consultant</h3><p class="org">Next Vision S.r.l.</p><p>I engineered real-time industrial vision pipelines for 3D hand–object interaction detection and developed methods to transfer models trained on synthetic data to real environments.</p></article>
+          <article><p class="eyebrow">Oct 2020 – Oct 2023</p><h3>Research Fellow</h3><p class="org">University of Catania</p><p>I prototyped and evaluated algorithms for recognizing and anticipating interactions from egocentric images.</p></article>
+        </div>
+        <aside class="profile">
+          <h3>Education</h3><p><strong>Ph.D. in Computer Science</strong><br>University of Catania · 2020–2024</p>
+          <p class="muted">Thesis: Synthetic Data for Understanding Egocentric Hand-Object Interactions</p>
+          <h3>Technical focus</h3>
+          <p>Simulation with Unity and NVIDIA Isaac Sim, synthetic and multimodal datasets, sim-to-real adaptation, and computer vision with PyTorch and OpenCV. Python, C++, and C#.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="publications" aria-labelledby="publications-title">
+      <div class="section-heading"><h2 id="publications-title">Selected publications</h2><a href="https://scholar.google.com/citations?user=yKMoekcAAAAJ">Google Scholar</a></div>
+      <ul class="rows publications">
+        <li><a href="https://doi.org/10.1007/s11263-026-02838-8">Leveraging Synthetic Data for Enhancing Egocentric Hand-Object Interaction Detection</a><span>IJCV · 2026</span></li>
+        <li><a href="https://arxiv.org/abs/2605.18214">EgoInteract: Synthetic Egocentric Videos Generation for Interaction Understanding and Anticipation</a><span>arXiv · 2026</span></li>
+        <li><a href="https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/08953.pdf">Are Synthetic Data Useful for Egocentric Hand-Object Interaction Detection?</a><span>ECCV · 2024</span></li>
+        <li><a href="https://doi.org/10.1016/j.cviu.2024.103984">Exploiting Multimodal Synthetic Data for Egocentric Human-Object Interaction Detection in an Industrial Scenario</a><span>CVIU · 2024</span></li>
+        <li><a href="https://openaccess.thecvf.com/content/WACV2024/html/Ragusa_ENIGMA-51_Towards_a_Fine-Grained_Understanding_of_Human_Behavior_in_Industrial_WACV_2024_paper.html">ENIGMA-51: Towards a Fine-Grained Understanding of Human Behavior in Industrial Scenarios</a><span>WACV · 2024</span></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer wrap" id="contact">
+    <div><h2>Contact</h2><p>Rosario Leonardi · Catania, Italy</p></div>
+    <div class="links"><a href="https://it.linkedin.com/in/rosario-leonardi-1aa896100">LinkedIn</a><a href="https://iplab.dmi.unict.it/authors/rosario-leonardi/">University profile</a><a href="https://orcid.org/0009-0001-8693-3826">ORCID</a></div>
+  </footer>
+</body>
+</html>
